@@ -5,7 +5,7 @@ https://developers.arcgis.com/net/desktop/guide/system-requirements.htm
 
 ###Level 1 sanity
 ####what to test
-Listed issues in [dotnet-test-report](https://devtopia.esri.com/runtime/dotnet-test-reports/issues) repo.
+Listed as issues in [dotnet-test-report](https://devtopia.esri.com/runtime/dotnet-test-reports/issues) repo.
 Each day, test at least one API. Make sure to **closed** the issue and mark as **pass/fail** when you are done. Next time reopen the issue. This way, the Jenkins will be able to generate test report, more info to follow. 
 
 **Desktop**: Search milestone "ReleaseSanity-1026-Desktop-Win81x64", [link](https://devtopia.esri.com/runtime/dotnet-test-reports/issues?q=is%3Aissue+milestone%3AReleaseSanity-1026-Desktop-Win81x64+is%3Aopen). 
