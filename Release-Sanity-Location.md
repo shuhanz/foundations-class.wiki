@@ -11,5 +11,5 @@ https://devtopia.esri.com/runtime/dotnet-test-reports/issues?q=is%3Aissue+milest
 
 ###Android 
 
-Listed as issues in [java-android-test-harness ](https://devtopia.esri.com/runtime/java-android-test-harness/issues?q=is:open+is:issue+label:%22release+sanity%22), search label "release sanity" and "sanity"
+Listed as issues in [java-android-test-harness ](https://devtopia.esri.com/runtime/java-android-test-harness/issues?q=is:open+is:issue+label:%22release+sanity%22), search label **"release sanity"**and **"sanity"**
 
