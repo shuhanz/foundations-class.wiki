@@ -17,4 +17,7 @@ https://devtopia.esri.com/runtime/dotnet-test-reports/issues?q=is%3Aissue+milest
 
 ####how to test 
 Sample location: All dotnet samples are located at esri public GitHub site [arcgis-runtime-samples-dotnet](https://github.com/Esri/arcgis-runtime-samples-dotnet) repo. All samples for 10.2.6 are under **v-next** branch. Download or clone the sample to your test machine. Note: if you download samples using "download zip", you will need a separate download for sample data, locate in [arcgis-runtime-samples-data](https://github.com/Esri/arcgis-runtime-samples-data) repo. 
+
 Run sample application: see instruction from [here](https://github.com/Esri/arcgis-runtime-samples-dotnet/tree/v.next) in readme section.
+
+Report Issues: Comment under the issue with error message and steps to repo, and make sure to mention @pree6725. 
